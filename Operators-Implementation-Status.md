@@ -1,5 +1,3 @@
-# Operators Implementation Status
-
 Implementation status of all Standard Query Operators:
 
 ![Meter](https://chart.apis.google.com/chart?chs=225x125&cht=gom&chd=t:100)
